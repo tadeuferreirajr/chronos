@@ -16,6 +16,10 @@ window.CHRONOS_NETWORK = {
     [
       "shakespeare",
       "Shakespeare e a música"
+    ],
+    [
+      "aristoteles",
+      "Aristóteles e seus legados"
     ]
   ],
   "nodes": [
@@ -228,6 +232,256 @@ window.CHRONOS_NETWORK = {
       "kind": "Obra",
       "group": "shakespeare",
       "description": "Abertura-fantasia iniciada em 1869, revisada posteriormente."
+    },
+    {
+      "id": "aristotle",
+      "title": "Aristóteles",
+      "author": "Estagira / Atenas",
+      "year": -384,
+      "area": "Filosofia",
+      "kind": "Pessoa",
+      "group": "aristoteles",
+      "description": "384–322 a.C. Filósofo grego cuja investigação abrangeu lógica, ética, política, teoria literária e estudo da natureza."
+    },
+    {
+      "id": "plato",
+      "title": "Platão",
+      "author": "Atenas",
+      "year": -427,
+      "area": "Filosofia",
+      "kind": "Pessoa",
+      "group": "aristoteles",
+      "description": "c. 427–347 a.C. Mestre de Aristóteles na Academia."
+    },
+    {
+      "id": "oedipus",
+      "title": "Édipo Rei",
+      "author": "Sófocles",
+      "year": -429,
+      "area": "Literatura",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Tragédia ateniense, data aproximada. Aristóteles analisou seu enredo na Poética."
+    },
+    {
+      "id": "lyceum",
+      "title": "Fundação do Liceu",
+      "author": "Aristóteles",
+      "year": -335,
+      "area": "Filosofia",
+      "kind": "Evento",
+      "group": "aristoteles",
+      "description": "Escola filosófica fundada em Atenas por volta de 335 a.C., posteriormente conhecida pela tradição peripatética."
+    },
+    {
+      "id": "theophrastus",
+      "title": "Teofrasto assume o Liceu",
+      "author": "Teofrasto",
+      "year": -322,
+      "area": "Filosofia",
+      "kind": "Evento",
+      "group": "aristoteles",
+      "description": "Teofrasto (c. 371–287 a.C.), colaborador e sucessor de Aristóteles, assume a direção do Liceu por volta de 322 a.C."
+    },
+    {
+      "id": "organon",
+      "title": "Órganon (tratados de lógica)",
+      "author": "Aristóteles",
+      "year": -350,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Conjunto de tratados lógicos escritos no século IV a.C.; título coletivo posterior. A data é representativa."
+    },
+    {
+      "id": "metaphysics",
+      "title": "Metafísica",
+      "author": "Aristóteles",
+      "year": -350,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Tratados sobre ser, substância, princípios e causas. Século IV a.C.; data representativa."
+    },
+    {
+      "id": "ethics",
+      "title": "Ética a Nicômaco",
+      "author": "Aristóteles",
+      "year": -350,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Investigação da vida boa, virtudes, justiça e deliberação prática. Século IV a.C.; data representativa."
+    },
+    {
+      "id": "physics",
+      "title": "Física",
+      "author": "Aristóteles",
+      "year": -350,
+      "area": "Ciência",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Tratados sobre mudança, natureza, movimento e causalidade. Século IV a.C.; data representativa."
+    },
+    {
+      "id": "poetics",
+      "title": "Poética",
+      "author": "Aristóteles",
+      "year": -335,
+      "area": "Literatura",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Análise da tragédia, da imitação artística e da estrutura do enredo. Século IV a.C.; data aproximada."
+    },
+    {
+      "id": "politics",
+      "title": "Política",
+      "author": "Aristóteles",
+      "year": -350,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Investigação das formas de governo, cidadania e fins da comunidade política. Século IV a.C.; data representativa."
+    },
+    {
+      "id": "boethius",
+      "title": "Traduções de lógica",
+      "author": "Boécio",
+      "year": 516,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Traduções e comentários em latim das obras lógicas de Aristóteles no início do século VI; 516 é uma data representativa."
+    },
+    {
+      "id": "avicenna",
+      "title": "Metafísica de A cura",
+      "author": "Avicena (Ibn Sina)",
+      "year": 1020,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Parte metafísica da enciclopédia filosófica A cura, composta no início do século XI; data aproximada."
+    },
+    {
+      "id": "averroes",
+      "title": "Grande comentário à Metafísica",
+      "author": "Averróis (Ibn Rushd)",
+      "year": 1190,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Comentário árabe à Metafísica, produzido no final do século XII; data aproximada."
+    },
+    {
+      "id": "aquinasmeta",
+      "title": "Comentário à Metafísica",
+      "author": "Tomás de Aquino",
+      "year": 1272,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Comentário filosófico de Tomás de Aquino à Metafísica de Aristóteles, c. 1270–1273."
+    },
+    {
+      "id": "aquinaseth",
+      "title": "Comentário à Ética",
+      "author": "Tomás de Aquino",
+      "year": 1271,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Comentário à Ética a Nicômaco, datado de 1271–1272."
+    },
+    {
+      "id": "aquinaspolit",
+      "title": "Comentário à Política",
+      "author": "Tomás de Aquino",
+      "year": 1270,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Comentário inacabado à Política, elaborado por volta de 1269–1272."
+    },
+    {
+      "id": "summa",
+      "title": "Suma Teológica",
+      "author": "Tomás de Aquino",
+      "year": 1265,
+      "area": "Religião",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Projeto teológico de 1265–1274, no qual ideias aristotélicas são reelaboradas em uma estrutura cristã."
+    },
+    {
+      "id": "danteinferno",
+      "title": "Inferno (Divina Comédia)",
+      "author": "Dante Alighieri",
+      "year": 1314,
+      "area": "Literatura",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Primeira parte da Divina Comédia, concluída aproximadamente na década de 1310."
+    },
+    {
+      "id": "renaissancepoetics",
+      "title": "Comentário à Poética",
+      "author": "Lodovico Castelvetro",
+      "year": 1570,
+      "area": "Literatura",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Comentário renascentista à Poética, parte da retomada de Aristóteles na crítica literária do século XVI."
+    },
+    {
+      "id": "demotu",
+      "title": "De motu",
+      "author": "Galileu Galilei",
+      "year": 1590,
+      "area": "Ciência",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Manuscritos sobre o movimento elaborados por volta de 1590, nos quais Galileu critica aspectos da física de Aristóteles."
+    },
+    {
+      "id": "lessing",
+      "title": "Dramaturgia de Hamburgo",
+      "author": "G. E. Lessing",
+      "year": 1767,
+      "area": "Literatura",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Ensaios de crítica teatral publicados entre 1767 e 1769."
+    },
+    {
+      "id": "capital",
+      "title": "O Capital, livro I",
+      "author": "Karl Marx",
+      "year": 1867,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Análise crítica da economia política, incluindo a investigação do valor e da troca."
+    },
+    {
+      "id": "aftervirtue",
+      "title": "Depois da virtude",
+      "author": "Alasdair MacIntyre",
+      "year": 1981,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "aristoteles",
+      "description": "Reelaboração moderna da tradição aristotélica das virtudes."
+    },
+    {
+      "id": "latinreception",
+      "title": "Recepção latina de Aristóteles",
+      "author": "Escolástica medieval",
+      "year": 1200,
+      "area": "Filosofia",
+      "kind": "Movimento",
+      "group": "aristoteles",
+      "description": "Recepção e estudo dos textos aristotélicos e de seus comentadores na Europa latina, especialmente entre os séculos XII e XIII; 1200 é uma data representativa."
     }
   ],
   "edges": [
@@ -398,6 +652,214 @@ window.CHRONOS_NETWORK = {
       "description": "Tchaikovsky criou uma fantasia musical independente baseada na tragédia de Shakespeare.",
       "source": "https://shakespeare.nd.edu/shows/events/2016/04/16/romeo-and-juliet-in-concert/",
       "institution": "University of Notre Dame"
+    },
+    {
+      "from": "plato",
+      "to": "aristotle",
+      "type": "Ensino",
+      "description": "Aristóteles estudou na Academia de Platão. Sua filosofia desenvolve e também contesta ideias do mestre; a formação não ocorreu no ano de nascimento.",
+      "source": "https://plato.stanford.edu/entries/aristotle/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "aristotle",
+      "to": "lyceum",
+      "type": "Consequência",
+      "description": "Aristóteles fundou o Liceu, criando uma instituição dedicada à pesquisa e ao ensino.",
+      "source": "https://plato.stanford.edu/entries/aristotle/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "lyceum",
+      "to": "theophrastus",
+      "type": "Desenvolvimento",
+      "description": "Teofrasto sucedeu Aristóteles na direção do Liceu após a saída de Aristóteles de Atenas; foi colaborador, não simplesmente discípulo.",
+      "source": "https://plato.stanford.edu/entries/theophrastus/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "aristotle",
+      "to": "organon",
+      "type": "Autoria",
+      "description": "Aristóteles escreveu os tratados que posteriormente foram reunidos sob o título Órganon.",
+      "source": "https://plato.stanford.edu/entries/aristotle/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "aristotle",
+      "to": "metaphysics",
+      "type": "Autoria",
+      "description": "Aristóteles elaborou os tratados reunidos sob o título Metafísica.",
+      "source": "https://plato.stanford.edu/entries/aristotle/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "aristotle",
+      "to": "ethics",
+      "type": "Autoria",
+      "description": "Aristóteles escreveu a Ética a Nicômaco; a origem do título é posterior e incerta.",
+      "source": "https://plato.stanford.edu/entries/aristotle-ethics/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "aristotle",
+      "to": "physics",
+      "type": "Autoria",
+      "description": "Aristóteles desenvolveu uma investigação sistemática do movimento e da natureza em seus tratados.",
+      "source": "https://plato.stanford.edu/entries/aristotle/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "aristotle",
+      "to": "poetics",
+      "type": "Autoria",
+      "description": "Aristóteles investigou a arte poética, especialmente a tragédia e seu enredo.",
+      "source": "https://plato.stanford.edu/entries/aristotle-aesthetics/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "aristotle",
+      "to": "politics",
+      "type": "Autoria",
+      "description": "Aristóteles examinou a organização da comunidade política e suas finalidades.",
+      "source": "https://plato.stanford.edu/entries/aristotle/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "oedipus",
+      "to": "poetics",
+      "type": "Influência",
+      "description": "Aristóteles utiliza a tragédia de Sófocles na análise da construção dramática e de seus efeitos.",
+      "source": "https://plato.stanford.edu/entries/aristotle-aesthetics/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "organon",
+      "to": "boethius",
+      "type": "Tradução",
+      "description": "Boécio traduziu e comentou textos lógicos aristotélicos, como Categorias e Da interpretação, ajudando a transmiti-los ao Ocidente latino.",
+      "source": "https://plato.stanford.edu/entries/medieval-categories/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "metaphysics",
+      "to": "avicenna",
+      "type": "Desenvolvimento",
+      "description": "Avicena reelaborou questões metafísicas aristotélicas em sua própria filosofia, não se limitando a reproduzi-las.",
+      "source": "https://plato.stanford.edu/entries/arabic-islamic-influence/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "metaphysics",
+      "to": "averroes",
+      "type": "Comentário",
+      "description": "Averróis elaborou um amplo comentário sobre a Metafísica, interpretando os argumentos de Aristóteles.",
+      "source": "https://plato.stanford.edu/entries/arabic-islamic-influence/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "avicenna",
+      "to": "latinreception",
+      "type": "Influência",
+      "description": "A metafísica de Avicena foi uma das fontes árabes mais importantes para a metafísica escolástica latina.",
+      "source": "https://plato.stanford.edu/entries/arabic-islamic-influence/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "averroes",
+      "to": "latinreception",
+      "type": "Influência",
+      "description": "O grande comentário de Averróis foi uma das fontes árabes mais importantes para a metafísica escolástica latina.",
+      "source": "https://plato.stanford.edu/entries/arabic-islamic-influence/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "metaphysics",
+      "to": "aquinasmeta",
+      "type": "Comentário",
+      "description": "Tomás de Aquino produziu um comentário dedicado à Metafísica entre aproximadamente 1270 e 1273.",
+      "source": "https://plato.stanford.edu/entries/aquinas/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "ethics",
+      "to": "aquinaseth",
+      "type": "Comentário",
+      "description": "Tomás de Aquino comentou a Ética a Nicômaco em 1271–1272.",
+      "source": "https://plato.stanford.edu/entries/aquinas/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "politics",
+      "to": "aquinaspolit",
+      "type": "Comentário",
+      "description": "Tomás de Aquino escreveu um comentário inacabado à Política por volta de 1269–1272.",
+      "source": "https://plato.stanford.edu/entries/aquinas/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "ethics",
+      "to": "summa",
+      "type": "Influência",
+      "description": "Na Suma Teológica, Tomás reelabora virtudes, prudência e finalidades humanas em sua teologia moral.",
+      "source": "https://plato.stanford.edu/entries/aquinas-moral-political/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "ethics",
+      "to": "danteinferno",
+      "type": "Influência",
+      "description": "A classificação de faltas morais no Inferno combina fontes cristãs, ideias de Aristóteles e outros autores clássicos.",
+      "source": "https://lecturadantisandreapolitana.wp.st-andrews.ac.uk/sin-and-evil-dante-and-you/step-4-dante/",
+      "institution": "University of St Andrews"
+    },
+    {
+      "from": "poetics",
+      "to": "renaissancepoetics",
+      "type": "Comentário",
+      "description": "A recuperação da Poética no Renascimento motivou comentários e teorias literárias; Castelvetro foi figura importante desse movimento.",
+      "source": "https://academic.oup.com/reference/62416/reference-article-abstract/555929241",
+      "institution": "Oxford Bibliographies"
+    },
+    {
+      "from": "physics",
+      "to": "demotu",
+      "type": "Crítica",
+      "description": "Galileu contestou categorias aristotélicas sobre o movimento da matéria nos manuscritos que elaborou a partir de cerca de 1590.",
+      "source": "https://plato.stanford.edu/entries/galileo/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "poetics",
+      "to": "lessing",
+      "type": "Influência",
+      "description": "Lessing reinterpretou a Poética em sua crítica teatral, questionando leituras dos dramaturgos franceses.",
+      "source": "https://www.eltereader.hu/media/2013/06/The_Sight_the_Voice_and-_the_Deed_opt.pdf#page=27",
+      "institution": "Eötvös Loránd University"
+    },
+    {
+      "from": "ethics",
+      "to": "capital",
+      "type": "Crítica",
+      "description": "Marx analisa a discussão aristotélica da equivalência na troca e aponta limites históricos em seu entendimento do valor. Não se trata de uma adesão à teoria de Aristóteles.",
+      "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+      "institution": "O Capital, livro I, cap. 1"
+    },
+    {
+      "from": "ethics",
+      "to": "aftervirtue",
+      "type": "Desenvolvimento",
+      "description": "MacIntyre propõe recuperar e reformular a concepção aristotélica da virtude para enfrentar problemas da filosofia moral moderna.",
+      "source": "https://www.ebsco.com/research-starters/literature-and-writing/after-virtue-alasdair-macintyre/",
+      "institution": "EBSCO Research Starters"
+    },
+    {
+      "from": "latinreception",
+      "to": "aquinasmeta",
+      "type": "Contexto histórico",
+      "description": "Tomás de Aquino foi um dos principais intérpretes de Aristóteles no contexto da reintrodução de seus textos na filosofia cristã medieval.",
+      "institution": "Stanford Encyclopedia of Philosophy",
+      "source": "https://plato.stanford.edu/entries/aristotle/"
     }
   ]
 };
