@@ -12,3 +12,37 @@ html,body{height:100%;margin:0;overflow:hidden}body{font:15px/1.45 Arial,Helveti
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 @media(max-width:700px){.node-label{font-size:18px;stroke-width:2}.node.root .node-label{font-size:19px}.node-meta{font-size:13px}.map-title{max-width:min(190px,55vw)}.detail-content h1{font-weight:400}.map-footer .instruction{font-size:10px}}
+
+/* Reading-first map typography: solid contrast, no text outline, generous leading. */
+:root{--ink:#17212b;--muted:#425568;--label-bg:#f6f7f9;--label-size:21px;--node-date-size:14px}
+:root[data-theme=dark]{--ink:#f2f5f8;--muted:#c3d0dd;--label-bg:#101923}
+:root[data-font=large]{--label-size:26px;--node-date-size:16px}
+body,button,input,select,.node-label,.node-meta,.map-title,.detail-content h1{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+.node-label,.node.root .node-label{font-family:inherit;font-size:var(--label-size);font-weight:400;fill:var(--ink);stroke:none;paint-order:normal;letter-spacing:0}
+.node-meta{font-family:inherit;font-size:var(--node-date-size);font-weight:400;fill:var(--muted);stroke:none;paint-order:normal}
+.node .label-bg{fill:var(--label-bg);stroke:none;opacity:1;pointer-events:none}
+.node.root .node-label{fill:var(--selected)}
+.node .more-text{font:400 13px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;fill:var(--ink)}
+.node .more{stroke:var(--line)}
+.edge-path-label{font:400 14px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;stroke:var(--label-bg);stroke-width:5px}
+.detail-content h1{font-size:25px;font-weight:400;line-height:1.25}
+.detail-content p,.relation-name,.detail-actions button{font-size:15px}
+.relation-name small,.tag,.relation-title,.relation-summary{font-size:13px}
+.map-title strong{font-size:16px;font-weight:400}
+.catalog-item strong{font-weight:400;font-size:17px}
+.font-button{height:38px;min-width:42px;padding:0 8px;font-size:15px;font-weight:400}
+.font-button[aria-pressed=true]{color:var(--accent);background:var(--accent-soft);border-color:var(--accent)}
+@media(max-width:700px){
+ :root{--label-size:22px;--node-date-size:15px}
+ :root[data-font=large]{--label-size:27px;--node-date-size:17px}
+ .header-actions{gap:5px}.font-button{height:31px;min-width:34px;font-size:13px;padding:0 5px}
+ .detail-content h1{font-size:22px;line-height:1.2}
+ .inspector:not(.expanded) .detail-content h1{max-height:51px}
+ .inspector .detail-meta .tag{font-size:11px}
+ .detail-actions button{font-size:13px}
+ .inspector:not(.expanded) .detail-actions button{font-size:12px}
+ .filter-toggle,.modes button{font-size:13px}
+ .map-title strong{font-size:14px}
+ .map-title span{font-size:11px}
+ .catalog-item strong{font-size:15px}
+}
