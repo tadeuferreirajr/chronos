@@ -20,6 +20,10 @@ window.CHRONOS_NETWORK = {
     [
       "aristoteles",
       "Aristóteles e seus legados"
+    ],
+    [
+      "bachelier",
+      "Bachelier e a matemática financeira"
     ]
   ],
   "nodes": [
@@ -482,6 +486,146 @@ window.CHRONOS_NETWORK = {
       "kind": "Movimento",
       "group": "aristoteles",
       "description": "Recepção e estudo dos textos aristotélicos e de seus comentadores na Europa latina, especialmente entre os séculos XII e XIII; 1200 é uma data representativa."
+    },
+    {
+      "id": "bachelier",
+      "title": "Louis Bachelier",
+      "author": "Louis Bachelier (1870–1946)",
+      "year": 1870,
+      "area": "Ciência",
+      "kind": "Pessoa",
+      "group": "bachelier",
+      "description": "Matemático francês pioneiro na aplicação de processos aleatórios à precificação de opções. Sua tese de 1900 antecede em décadas a matemática financeira moderna."
+    },
+    {
+      "id": "bachelier1900",
+      "title": "Théorie de la spéculation",
+      "author": "Louis Bachelier",
+      "year": 1900,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Tese que modela variações de preços por movimento browniano aritmético e calcula preços de opções. O modelo admite preços negativos."
+    },
+    {
+      "id": "ito1944",
+      "title": "Cálculo de Itô",
+      "author": "Kiyosi Itô",
+      "year": 1944,
+      "area": "Ciência",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "A integral estocástica de Itô fornece a linguagem matemática para equações diferenciais estocásticas e para os modelos modernos de ativos."
+    },
+    {
+      "id": "samuelson1965",
+      "title": "Rational Theory of Warrant Pricing",
+      "author": "Paul Samuelson",
+      "year": 1965,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Retoma criticamente Bachelier e usa uma estrutura de preços com distribuição lognormal, evitando preços negativos das ações."
+    },
+    {
+      "id": "bs1973",
+      "title": "Black–Scholes",
+      "author": "Fischer Black e Myron Scholes",
+      "year": 1973,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "The Pricing of Options and Corporate Liabilities: precificação por replicação e hedge dinâmico, sem depender diretamente do retorno esperado da ação."
+    },
+    {
+      "id": "merton1973",
+      "title": "Theory of Rational Option Pricing",
+      "author": "Robert C. Merton",
+      "year": 1973,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Desenvolve a teoria de precificação sem arbitragem em tempo contínuo e generaliza o trabalho de Black e Scholes, incluindo questões de dividendos e exercício."
+    },
+    {
+      "id": "merton1974",
+      "title": "Modelo de Merton: risco de crédito",
+      "author": "Robert C. Merton",
+      "year": 1974,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "On the Pricing of Corporate Debt: interpreta o patrimônio da empresa como uma call sobre seus ativos e a dívida arriscada como dívida sem risco menos uma put."
+    },
+    {
+      "id": "black1976",
+      "title": "Modelo de Black (1976)",
+      "author": "Fischer Black",
+      "year": 1976,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "The Pricing of Commodity Contracts: adapta o arcabouço de opções à precificação de opções sobre preços futuros."
+    },
+    {
+      "id": "crr1979",
+      "title": "Modelo binomial",
+      "author": "John Cox, Stephen Ross e Mark Rubinstein",
+      "year": 1979,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Option Pricing: A Simplified Approach: árvore discreta de preços, replicação e avaliação, inclusive de opções americanas. Black–Scholes aparece como caso-limite sob condições apropriadas."
+    },
+    {
+      "id": "hp1981",
+      "title": "Precificação por martingais",
+      "author": "J. Michael Harrison e Stanley Pliska",
+      "year": 1981,
+      "area": "Ciência",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Martingales and stochastic integrals in the theory of continuous trading: formaliza a relação entre negociação contínua, ausência de arbitragem e medidas de martingal."
+    },
+    {
+      "id": "heston1993",
+      "title": "Modelo de Heston",
+      "author": "Steven Heston",
+      "year": 1993,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Uma alternativa ao modelo de volatilidade constante: a própria variância evolui estocasticamente."
+    },
+    {
+      "id": "nobel1997",
+      "title": "Nobel de Economia de 1997",
+      "author": "Myron Scholes e Robert C. Merton",
+      "year": 1997,
+      "area": "História",
+      "kind": "Evento",
+      "group": "bachelier",
+      "description": "Reconhecimento pelo método de avaliação de derivativos. Fischer Black havia falecido em 1995 e não recebeu o prêmio."
+    },
+    {
+      "id": "normal2020",
+      "title": "Preços negativos do petróleo",
+      "author": "Mercados de derivativos",
+      "year": 2020,
+      "area": "História",
+      "kind": "Evento",
+      "group": "bachelier",
+      "description": "O choque de preços negativos tornou inadequados alguns modelos lognormais; bolsas adotaram temporariamente modelos normais para determinados contratos."
+    },
+    {
+      "id": "bachelier2022",
+      "title": "A Black–Scholes user's guide to the Bachelier model",
+      "author": "Jaehyuk Choi e coautores",
+      "year": 2022,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Estudo moderno sobre o modelo normal de Bachelier, motivado pela transição de modelos em mercados de energia em 2020."
     }
   ],
   "edges": [
@@ -860,6 +1004,166 @@ window.CHRONOS_NETWORK = {
       "description": "Tomás de Aquino foi um dos principais intérpretes de Aristóteles no contexto da reintrodução de seus textos na filosofia cristã medieval.",
       "institution": "Stanford Encyclopedia of Philosophy",
       "source": "https://plato.stanford.edu/entries/aristotle/"
+    },
+    {
+      "from": "bachelier",
+      "to": "bachelier1900",
+      "type": "Autoria",
+      "description": "Bachelier apresenta seu modelo matemático de especulação em sua tese de doutorado de 1900.",
+      "institution": "Numdam — tese original",
+      "source": "https://www.numdam.org/item/ASENS_1900_3_17__21_0/"
+    },
+    {
+      "from": "bachelier1900",
+      "to": "ito1944",
+      "type": "Influência",
+      "description": "O panorama histórico de Merton registra a influencia do trabalho pioneiro de Bachelier na tradição de pesquisa de processos estocásticos de Itô, sem equiparar os dois modelos.",
+      "institution": "Robert C. Merton — The Derivatives Sourcebook",
+      "source": "https://robertcmerton.com/wp-content/uploads/2016/05/The-Derivatives-Sourcebook.-Foundations-and-Trends-in-Finance.pdf"
+    },
+    {
+      "from": "bachelier1900",
+      "to": "samuelson1965",
+      "type": "Crítica",
+      "description": "Samuelson discute explicitamente o modelo de Bachelier e a dificuldade de admitir preços negativos para ações.",
+      "institution": "Paul Samuelson — artigo original",
+      "source": "https://gwern.net/doc/economics/1965-samuelson.pdf"
+    },
+    {
+      "from": "bachelier1900",
+      "to": "merton1973",
+      "type": "Contexto histórico",
+      "description": "Merton identifica Bachelier como a origem histórica da literatura matemática de precificação de opções.",
+      "institution": "Robert C. Merton — artigo original",
+      "source": "https://finance.martinsewell.com/option-pricing/Merton1973.pdf"
+    },
+    {
+      "from": "ito1944",
+      "to": "merton1973",
+      "type": "Influência",
+      "description": "O cálculo estocástico oferece a ferramenta para a análise de replicação e preços de opções em tempo contínuo.",
+      "institution": "Robert C. Merton — artigo original",
+      "source": "https://finance.martinsewell.com/option-pricing/Merton1973.pdf"
+    },
+    {
+      "from": "samuelson1965",
+      "to": "merton1973",
+      "type": "Influência",
+      "description": "Merton discute o trabalho de Samuelson e desenvolve uma teoria mais abrangente da precificação de opções.",
+      "institution": "Robert C. Merton — artigo original",
+      "source": "https://finance.martinsewell.com/option-pricing/Merton1973.pdf"
+    },
+    {
+      "from": "bs1973",
+      "to": "merton1973",
+      "type": "Desenvolvimento",
+      "description": "Trabalhos contemporâneos e relacionados: Merton generaliza os resultados de Black e Scholes, incluindo condições além do caso básico. A seta indica dependência conceitual, não ordem de publicação.",
+      "institution": "Robert C. Merton — artigo original",
+      "source": "https://finance.martinsewell.com/option-pricing/Merton1973.pdf"
+    },
+    {
+      "from": "bs1973",
+      "to": "merton1974",
+      "type": "Desenvolvimento",
+      "description": "A teoria de opções é aplicada aos passivos corporativos: a dívida arriscada equivale à dívida sem risco menos uma put sobre os ativos da empresa.",
+      "institution": "Journal of Finance — artigo original",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1974.tb03058.x"
+    },
+    {
+      "from": "bs1973",
+      "to": "black1976",
+      "type": "Desenvolvimento",
+      "description": "Black adapta a teoria para opções sobre contratos futuros, com uso particularmente importante em commodities e derivativos de juros.",
+      "institution": "Journal of Financial Economics — artigo original",
+      "source": "https://www.sciencedirect.com/science/article/pii/0304405X76900246"
+    },
+    {
+      "from": "bs1973",
+      "to": "crr1979",
+      "type": "Desenvolvimento",
+      "description": "O modelo binomial oferece uma versão em tempo discreto da replicação; o modelo Black–Scholes pode ser obtido no limite.",
+      "institution": "Journal of Financial Economics — artigo original",
+      "source": "https://www.sciencedirect.com/science/article/pii/0304405X79900151"
+    },
+    {
+      "from": "bs1973",
+      "to": "hp1981",
+      "type": "Desenvolvimento",
+      "description": "A formulação de martingais amplia e formaliza a teoria de precificação em mercados de negociação contínua, incluindo o modelo Black–Scholes.",
+      "institution": "Stochastic Processes and their Applications — artigo original",
+      "source": "https://ideas.repec.org/a/eee/spapps/v11y1981i3p215-260.html"
+    },
+    {
+      "from": "ito1944",
+      "to": "hp1981",
+      "type": "Influência",
+      "description": "Integrais estocásticas fazem parte do arcabouço matemático usado por Harrison e Pliska para descrever estratégias e negociação contínua.",
+      "institution": "Stochastic Processes and their Applications — artigo original",
+      "source": "https://ideas.repec.org/a/eee/spapps/v11y1981i3p215-260.html"
+    },
+    {
+      "from": "bs1973",
+      "to": "heston1993",
+      "type": "Desenvolvimento",
+      "description": "Heston permite variância estocástica, relaxando a hipótese de volatilidade constante do modelo clássico.",
+      "institution": "Review of Financial Studies — artigo original",
+      "source": "https://doi.org/10.1093/rfs/6.2.327"
+    },
+    {
+      "from": "bs1973",
+      "to": "nobel1997",
+      "type": "Consequência",
+      "description": "O método de avaliação de derivativos desenvolvido por Black, Scholes e Merton é reconhecido pelo Nobel concedido a Scholes e Merton.",
+      "institution": "NBER — prêmio de 1997",
+      "source": "https://www.nber.org/news/robert-c-merton-and-myron-s-scholes-won-1997-nobel-prize-finding-ways-value-stock-options-and-other"
+    },
+    {
+      "from": "merton1973",
+      "to": "nobel1997",
+      "type": "Consequência",
+      "description": "O trabalho de Merton sobre precificação de opções é parte da contribuição reconhecida em 1997.",
+      "institution": "NBER — prêmio de 1997",
+      "source": "https://www.nber.org/news/robert-c-merton-and-myron-s-scholes-won-1997-nobel-prize-finding-ways-value-stock-options-and-other"
+    },
+    {
+      "from": "bachelier1900",
+      "to": "normal2020",
+      "type": "Influência",
+      "description": "O modelo normal admite preços negativos; em 2020 bolsas recorreram a ele em determinados mercados energéticos.",
+      "institution": "Journal of Futures Markets — Choi et al.",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/fut.22315"
+    },
+    {
+      "from": "normal2020",
+      "to": "bachelier2022",
+      "type": "Inspiração",
+      "description": "A mudança de modelos em 2020 motivou uma reavaliação prática da abordagem de Bachelier.",
+      "institution": "Journal of Futures Markets — Choi et al.",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/fut.22315"
+    },
+    {
+      "from": "bachelier1900",
+      "to": "bachelier2022",
+      "type": "Desenvolvimento",
+      "description": "O estudo atualiza e sistematiza as fórmulas normais de Bachelier para aplicações contemporâneas.",
+      "institution": "Journal of Futures Markets — Choi et al.",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/fut.22315"
+    },
+    {
+      "from": "bs1973",
+      "to": "bachelier2022",
+      "type": "Contexto histórico",
+      "description": "O guia contrasta os modelos normal e lognormal e apresenta conversões e aplicações de ambos.",
+      "institution": "Journal of Futures Markets — Choi et al.",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/fut.22315"
+    },
+    {
+      "from": "samuelson1965",
+      "to": "bs1973",
+      "type": "Crítica",
+      "description": "Black e Scholes citam Samuelson explicitamente e criticam a dependência de parâmetros desconhecidos de retorno e desconto. Sua solução usa um portfólio protegido e a condição de ausência de arbitragem.",
+      "institution": "Black e Scholes — artigo original, Princeton",
+      "source": "https://www.cs.princeton.edu/courses/archive/fall08/cos323/papers/black_scholes73.pdf"
     }
   ]
 };
