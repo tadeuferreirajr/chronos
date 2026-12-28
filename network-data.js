@@ -635,7 +635,9 @@ window.CHRONOS_NETWORK = {
       "area": "Economia",
       "kind": "Pessoa",
       "group": "bachelier",
-      "description": "Ex-operador de opções, pesquisador de incerteza, risco e eventos extremos. Critica o uso acrítico de modelos financeiros, especialmente sob caudas pesadas."
+      "description": "Ex-operador de opções, pesquisador de incerteza, risco e eventos extremos. Critica o uso acrítico de modelos financeiros, especialmente sob caudas pesadas.",
+      "living": true,
+      "profile": "https://www.penguinrandomhouse.com/authors/68695/nassim-nicholas-taleb/"
     },
     {
       "id": "mandelbrot1963",
@@ -696,6 +698,338 @@ window.CHRONOS_NETWORK = {
       "kind": "Obra",
       "group": "bachelier",
       "description": "Artigo que questiona a atribuição histórica e a aplicação prática da fórmula de Black–Scholes–Merton. Os autores argumentam que operadores seguem práticas de mercado anteriores e ajustam modelos às caudas e à assimetria; trata-se da tese dos autores, não de consenso."
+    },
+    {
+      "id": "thorp",
+      "title": "Edward O. Thorp",
+      "year": 1932,
+      "dateBasis": "nascimento",
+      "description": "Pioneiro de investimentos quantitativos, hedge de warrants e estratégias market-neutral.",
+      "profile": "https://www.societyforscience.org/alumni/notable/ed-thorp/",
+      "living": true,
+      "author": "Pesquisador",
+      "area": "Economia",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "scholes",
+      "title": "Myron Scholes",
+      "year": 1941,
+      "dateBasis": "nascimento",
+      "description": "Nobel de Economia de 1997, coautor do modelo Black–Scholes e professor emérito de Stanford.",
+      "profile": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes",
+      "living": true,
+      "author": "Pesquisador",
+      "area": "Economia",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "engle",
+      "title": "Robert Engle",
+      "year": 1942,
+      "dateBasis": "nascimento",
+      "description": "Nobel de 2003 pelo ARCH, pioneiro da modelagem econométrica de volatilidade variável.",
+      "profile": "https://www.stern.nyu.edu/faculty/bio/robert-engle",
+      "living": true,
+      "author": "Pesquisador",
+      "area": "Economia",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "merton",
+      "title": "Robert C. Merton",
+      "year": 1944,
+      "dateBasis": "nascimento",
+      "description": "Nobel de Economia de 1997, pioneiro de precificação contínua e risco de crédito. Professor do MIT Sloan.",
+      "profile": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton",
+      "living": true,
+      "author": "Pesquisador",
+      "area": "Economia",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "derman",
+      "title": "Emanuel Derman",
+      "year": 1945,
+      "dateBasis": "nascimento",
+      "description": "Físico e engenheiro financeiro, coautor de modelos de juros e volatilidade; professor emérito de Columbia.",
+      "profile": "https://emanuelderman.com/about/",
+      "living": true,
+      "author": "Pesquisador",
+      "area": "Economia",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "wilmott",
+      "title": "Paul Wilmott",
+      "year": 1959,
+      "dateBasis": "nascimento",
+      "description": "Matemático, autor de textos sobre derivativos e fundador do Certificate in Quantitative Finance (CQF).",
+      "profile": "https://www.cqf.com/overview",
+      "living": true,
+      "author": "Pesquisador",
+      "area": "Ciência",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "bollerslev",
+      "title": "Tim Bollerslev",
+      "year": 1986,
+      "dateBasis": "marco",
+      "description": "Autor do GARCH, generalização do ARCH. O ano indicado representa a publicação do GARCH, não seu nascimento.",
+      "profile": "https://scholars.duke.edu/publication/651658",
+      "living": true,
+      "author": "Marco de pesquisa",
+      "area": "Economia",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "heston",
+      "title": "Steven Heston",
+      "year": 1993,
+      "dateBasis": "marco",
+      "description": "Professor da University of Maryland e autor do modelo de volatilidade estocástica publicado em 1993.",
+      "profile": "https://www.rhsmith.umd.edu/directory/steve-heston",
+      "living": true,
+      "author": "Marco de pesquisa",
+      "area": "Economia",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "dupire",
+      "title": "Bruno Dupire",
+      "year": 1994,
+      "dateBasis": "marco",
+      "description": "Pioneiro da volatilidade local, capaz de calibrar o modelo a preços de opções de mercado. Recebeu o prêmio IAQF de 2026.",
+      "profile": "https://math-finance.cims.nyu.edu/2026/05/04/bruno-dupire-receives-the-2026-iaqf-northfield-financial-engineer-of-the-year-award/",
+      "living": true,
+      "author": "Marco de pesquisa",
+      "area": "Ciência",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "elkaroui",
+      "title": "Nicole El Karoui",
+      "year": 1997,
+      "dateBasis": "marco",
+      "description": "Matemática francesa, pioneira das equações diferenciais estocásticas retroativas aplicadas a finanças e da formação de quants. Data do artigo de referência.",
+      "profile": "https://www.polytechnique.edu/actualites/un-dialogue-entre-etudiants-et-professionnels-pour-decouvrir-les-metiers-quantitatifs-en-finance",
+      "living": true,
+      "author": "Marco de pesquisa",
+      "area": "Ciência",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "duffie",
+      "title": "Darrell Duffie",
+      "year": 1999,
+      "dateBasis": "marco",
+      "description": "Professor emérito de Stanford; referência em precificação dinâmica e risco de crédito. Ano do artigo sobre títulos sujeitos a default.",
+      "profile": "https://www.gsb.stanford.edu/faculty-research/faculty/darrell-duffie",
+      "living": true,
+      "author": "Marco de pesquisa",
+      "area": "Economia",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "gatheral",
+      "title": "Jim Gatheral",
+      "year": 2006,
+      "dateBasis": "marco",
+      "description": "Professor de matemática no Baruch College, referência em superfícies de volatilidade e rough volatility. Ano de seu livro The Volatility Surface.",
+      "profile": "https://mfe.baruch.cuny.edu/jgatheral/",
+      "living": true,
+      "author": "Marco de pesquisa",
+      "area": "Ciência",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "haug",
+      "title": "Espen Gaarder Haug",
+      "year": 2011,
+      "dateBasis": "marco",
+      "description": "Professor da Norwegian University of Life Sciences e especialista em opções, coautor de Taleb no artigo crítico de 2011.",
+      "profile": "https://www.nmbu.no/en/about/employees/espen-haug",
+      "living": true,
+      "author": "Marco de pesquisa",
+      "area": "Economia",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "rosenbaum",
+      "title": "Mathieu Rosenbaum",
+      "year": 2018,
+      "dateBasis": "marco",
+      "description": "Professor da École Polytechnique, pesquisador de rough volatility e microestrutura. Vencedor do prêmio Louis Bachelier em 2020.",
+      "profile": "https://www.polytechnique.edu/en/news/mathieu-rosenbaum-winner-louis-bachelier-prize-2020",
+      "living": true,
+      "author": "Marco de pesquisa",
+      "area": "Ciência",
+      "kind": "Pessoa",
+      "group": "bachelier"
+    },
+    {
+      "id": "arch1982",
+      "title": "Modelo ARCH",
+      "author": "Robert Engle",
+      "year": 1982,
+      "description": "Modelo estatístico que permite a variância condicional mudar com choques anteriores.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "garch1986",
+      "title": "Modelo GARCH",
+      "author": "Tim Bollerslev",
+      "year": 1986,
+      "description": "Generalização do ARCH que inclui variâncias condicionais passadas.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "hullwhite1987",
+      "title": "Volatilidade estocástica de Hull–White",
+      "author": "John Hull e Alan White",
+      "year": 1987,
+      "description": "Artigo histórico que relaxa a volatilidade constante e estuda preços de opções com volatilidade aleatória. John Hull faleceu em 2026.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "dupire1994",
+      "title": "Pricing with a Smile",
+      "author": "Bruno Dupire",
+      "year": 1994,
+      "description": "Volatilidade local: adapta Black–Scholes para reproduzir a superfície observada de preços europeus.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "dermankani1994",
+      "title": "The Volatility Smile and Its Implied Tree",
+      "author": "Emanuel Derman e Iraj Kani",
+      "year": 1994,
+      "description": "Árvores implícitas calibradas ao sorriso de volatilidade, reconciliando os preços de mercado com uma extensão de Black–Scholes.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "bsde1997",
+      "title": "Backward Stochastic Differential Equations in Finance",
+      "author": "Nicole El Karoui, Shige Peng e Marie-Claire Quenez",
+      "year": 1997,
+      "description": "Equações diferenciais estocásticas retroativas (BSDE) para valorar derivativos, inclusive com restrições ou preferências.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "duffie1999",
+      "title": "Modeling Term Structures of Defaultable Bonds",
+      "author": "Darrell Duffie e Kenneth Singleton",
+      "year": 1999,
+      "description": "Modelo de forma reduzida para precificar títulos e derivativos com risco de default usando martingais equivalentes.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "hestonNandi2000",
+      "title": "A Closed-Form GARCH Option Valuation Model",
+      "author": "Steven Heston e Saikat Nandi",
+      "year": 2000,
+      "description": "Fórmula de opções com variância GARCH; o modelo de Heston surge como limite contínuo numa versão do modelo.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "cqf2003",
+      "title": "Certificate in Quantitative Finance (CQF)",
+      "author": "Paul Wilmott",
+      "year": 2003,
+      "description": "Programa profissional de formação em finanças quantitativas criado por Wilmott.",
+      "area": "Economia",
+      "kind": "Evento",
+      "group": "bachelier"
+    },
+    {
+      "id": "gatheral2006",
+      "title": "The Volatility Surface",
+      "author": "Jim Gatheral; prefácio de Nassim Nicholas Taleb",
+      "year": 2006,
+      "description": "Livro prático de superfícies de volatilidade, volatilidade estocástica e local, precificação e hedge.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "wilmott2007",
+      "title": "Paul Wilmott Introduces Quantitative Finance",
+      "author": "Paul Wilmott",
+      "year": 2007,
+      "description": "Livro de formação em matemática financeira, Black–Scholes, Greeks, hedge e gestão de risco.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "rough2018",
+      "title": "Volatility is Rough",
+      "author": "Jim Gatheral, Thibault Jaisson e Mathieu Rosenbaum",
+      "year": 2018,
+      "description": "Evidência empírica de que a log-volatilidade apresenta rugosidade próxima a um movimento browniano fracionário com Hurst de cerca de 0,1.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "roughHeston2019",
+      "title": "The Characteristic Function of Rough Heston Models",
+      "author": "Omar El Euch e Mathieu Rosenbaum",
+      "year": 2019,
+      "description": "Extensão do modelo Heston para rough volatility, usando uma equação de Riccati fracionária.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
+    },
+    {
+      "id": "bachelierPrize2020",
+      "title": "Prêmio Louis Bachelier 2020",
+      "author": "Mathieu Rosenbaum",
+      "year": 2020,
+      "description": "Reconhecimento de sua contribuição à matemática financeira, especialmente volatilidade e microestrutura.",
+      "area": "Economia",
+      "kind": "Evento",
+      "group": "bachelier"
+    },
+    {
+      "id": "scholes2026",
+      "title": "Total Portfolio Approach and Dynamic Risk Management",
+      "author": "Myron Scholes, Phil e Allan Maymin",
+      "year": 2026,
+      "description": "Discussão contemporânea sobre liquidez, drawdown, gestão dinâmica de risco e construção de portfólios de longo prazo.",
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier"
     }
   ],
   "edges": [
@@ -1338,6 +1672,310 @@ window.CHRONOS_NETWORK = {
       "description": "O artigo critica o argumento de proteção dinâmica em tempo contínuo e discute a fragilidade das hipóteses de replicação quando existem saltos ou caudas pesadas.",
       "institution": "Journal of Economic Behavior & Organization — Haug e Taleb (2011)",
       "source": "https://doi.org/10.1016/j.jebo.2010.09.013"
+    },
+    {
+      "from": "thorp",
+      "to": "thorp1967",
+      "type": "Autoria",
+      "description": "Thorp e Kassouf publicaram Beat the Market, expondo a prática de proteção de warrants.",
+      "institution": "UCI — história de Thorp e opções",
+      "source": "https://exhibits.lib.uci.edu/thorp/higher"
+    },
+    {
+      "from": "scholes",
+      "to": "bs1973",
+      "type": "Autoria",
+      "description": "Scholes e Black são autores do artigo de 1973.",
+      "institution": "Black–Scholes, artigo original",
+      "source": "https://www.journals.uchicago.edu/doi/10.1086/260062"
+    },
+    {
+      "from": "merton",
+      "to": "merton1973",
+      "type": "Autoria",
+      "description": "Merton publicou sua teoria de precificação racional de opções em 1973.",
+      "institution": "Merton, artigo de 1973",
+      "source": "https://finance.martinsewell.com/option-pricing/Merton1973.pdf"
+    },
+    {
+      "from": "merton",
+      "to": "merton1974",
+      "type": "Autoria",
+      "description": "Merton aplicou a teoria de opções ao risco de crédito corporativo.",
+      "institution": "Merton, artigo de 1974",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1974.tb03058.x"
+    },
+    {
+      "from": "scholes",
+      "to": "nobel1997",
+      "type": "Consequência",
+      "description": "Scholes recebeu o prêmio em 1997 por suas contribuições à precificação de derivativos.",
+      "institution": "NBER — Nobel de 1997",
+      "source": "https://www.nber.org/news/robert-c-merton-and-myron-s-scholes-won-1997-nobel-prize-finding-ways-value-stock-options-and-other"
+    },
+    {
+      "from": "merton",
+      "to": "nobel1997",
+      "type": "Consequência",
+      "description": "Merton recebeu o prêmio em 1997 por suas contribuições à precificação de derivativos.",
+      "institution": "NBER — Nobel de 1997",
+      "source": "https://www.nber.org/news/robert-c-merton-and-myron-s-scholes-won-1997-nobel-prize-finding-ways-value-stock-options-and-other"
+    },
+    {
+      "from": "engle",
+      "to": "arch1982",
+      "type": "Autoria",
+      "description": "Engle introduziu o ARCH em 1982.",
+      "institution": "NYU Stern — Robert Engle",
+      "source": "https://www.stern.nyu.edu/faculty/bio/robert-engle"
+    },
+    {
+      "from": "bollerslev",
+      "to": "garch1986",
+      "type": "Autoria",
+      "description": "Bollerslev publicou sua generalização em 1986.",
+      "institution": "Bollerslev, artigo original",
+      "source": "https://doi.org/10.1016/0304-4076(86)90063-1"
+    },
+    {
+      "from": "arch1982",
+      "to": "garch1986",
+      "type": "Desenvolvimento",
+      "description": "O GARCH estende explicitamente o ARCH de Engle, incorporando variâncias condicionais passadas.",
+      "institution": "Bollerslev, artigo original",
+      "source": "https://doi.org/10.1016/0304-4076(86)90063-1"
+    },
+    {
+      "from": "bs1973",
+      "to": "hullwhite1987",
+      "type": "Crítica",
+      "description": "Hull e White examinam como a hipótese de volatilidade constante afeta preços de opções, substituindo-a por volatilidade estocástica.",
+      "institution": "Hull e White, artigo original",
+      "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.1987.tb02568.x"
+    },
+    {
+      "from": "hullwhite1987",
+      "to": "heston1993",
+      "type": "Contexto histórico",
+      "description": "Ambos integram a evolução dos modelos de volatilidade estocástica apresentados na literatura de precificação; Heston oferece uma forma específica de variância estocástica.",
+      "institution": "SIAM — Rough Volatility, cap. 1",
+      "source": "https://doi.org/10.1137/1.9781611977783.ch1"
+    },
+    {
+      "from": "heston",
+      "to": "heston1993",
+      "type": "Autoria",
+      "description": "Heston publicou o modelo de variância estocástica em 1993.",
+      "institution": "Heston, artigo original",
+      "source": "https://doi.org/10.1093/rfs/6.2.327"
+    },
+    {
+      "from": "dupire",
+      "to": "dupire1994",
+      "type": "Autoria",
+      "description": "Dupire publicou Pricing with a Smile em janeiro de 1994.",
+      "institution": "Risk — Pricing with a Smile",
+      "source": "https://www.risk.net/derivatives/equity-derivatives/1500211/pricing-with-a-smile"
+    },
+    {
+      "from": "bs1973",
+      "to": "dupire1994",
+      "type": "Desenvolvimento",
+      "description": "Dupire generaliza a volatilidade constante de Black–Scholes para uma função do preço e tempo, ajustada a preços de opções observados.",
+      "institution": "Risk — Pricing with a Smile",
+      "source": "https://www.risk.net/derivatives/equity-derivatives/1500211/pricing-with-a-smile"
+    },
+    {
+      "from": "derman",
+      "to": "dermankani1994",
+      "type": "Autoria",
+      "description": "Derman e Kani propuseram as árvores implícitas do sorriso de volatilidade.",
+      "institution": "Derman — artigo original",
+      "source": "https://emanuelderman.com/the-volatility-smile-and-its-implied-tree/"
+    },
+    {
+      "from": "bs1973",
+      "to": "dermankani1994",
+      "type": "Desenvolvimento",
+      "description": "A abordagem estende Black–Scholes para que o modelo seja consistente com a volatilidade implícita observada no mercado.",
+      "institution": "Derman — artigo original",
+      "source": "https://emanuelderman.com/the-volatility-smile-and-its-implied-tree/"
+    },
+    {
+      "from": "elkaroui",
+      "to": "bsde1997",
+      "type": "Autoria",
+      "description": "El Karoui, Peng e Quenez sistematizaram aplicações de equações retroativas em finanças.",
+      "institution": "Mathematical Finance — El Karoui et al.",
+      "source": "https://doi.org/10.1111/1467-9965.00022"
+    },
+    {
+      "from": "ito1944",
+      "to": "bsde1997",
+      "type": "Desenvolvimento",
+      "description": "A teoria das equações estocásticas retroativas emprega o cálculo estocástico de Itô para modelar problemas de avaliação sob incerteza.",
+      "institution": "Mathematical Finance — El Karoui et al.",
+      "source": "https://doi.org/10.1111/1467-9965.00022"
+    },
+    {
+      "from": "hp1981",
+      "to": "duffie1999",
+      "type": "Desenvolvimento",
+      "description": "Duffie e Singleton citam Harrison e Pliska e trabalham com precificação sob uma medida equivalente de martingal.",
+      "institution": "Duffie e Singleton — artigo original",
+      "source": "https://web.stanford.edu/~duffie/jstorlinks/ds2.pdf"
+    },
+    {
+      "from": "duffie",
+      "to": "duffie1999",
+      "type": "Autoria",
+      "description": "Duffie e Singleton publicaram um modelo de forma reduzida de risco de crédito.",
+      "institution": "Duffie e Singleton — artigo original",
+      "source": "https://web.stanford.edu/~duffie/jstorlinks/ds2.pdf"
+    },
+    {
+      "from": "garch1986",
+      "to": "hestonNandi2000",
+      "type": "Desenvolvimento",
+      "description": "Heston e Nandi aplicam a família GARCH à precificação de opções, obtendo fórmula fechada.",
+      "institution": "Heston e Nandi — artigo original",
+      "source": "https://doi.org/10.1093/rfs/13.3.585"
+    },
+    {
+      "from": "heston1993",
+      "to": "hestonNandi2000",
+      "type": "Desenvolvimento",
+      "description": "Uma versão do GARCH de Heston–Nandi contém o modelo de 1993 como limite em tempo contínuo.",
+      "institution": "Heston e Nandi — artigo original",
+      "source": "https://doi.org/10.1093/rfs/13.3.585"
+    },
+    {
+      "from": "heston",
+      "to": "hestonNandi2000",
+      "type": "Autoria",
+      "description": "Heston e Nandi desenvolveram o modelo de opções de variância GARCH.",
+      "institution": "Heston e Nandi — artigo original",
+      "source": "https://doi.org/10.1093/rfs/13.3.585"
+    },
+    {
+      "from": "wilmott",
+      "to": "cqf2003",
+      "type": "Consequência",
+      "description": "Wilmott fundou o programa profissional CQF em 2003.",
+      "institution": "CQF — história e fundador",
+      "source": "https://www.cqf.com/who-we-are"
+    },
+    {
+      "from": "wilmott",
+      "to": "wilmott2007",
+      "type": "Autoria",
+      "description": "Wilmott publicou o livro introdutório de finanças quantitativas.",
+      "institution": "Wiley — Paul Wilmott Introduces Quantitative Finance",
+      "source": "https://www.wiley.com/en-us/shop/general-finance-investments/paul-wilmott-introduces-quantitative-finance-p-9780470065372"
+    },
+    {
+      "from": "bs1973",
+      "to": "wilmott2007",
+      "type": "Ensino",
+      "description": "O livro de Wilmott ensina o modelo Black–Scholes, suas fórmulas, Greeks e extensões.",
+      "institution": "Wiley — Paul Wilmott Introduces Quantitative Finance",
+      "source": "https://www.wiley.com/en-us/shop/general-finance-investments/paul-wilmott-introduces-quantitative-finance-p-9780470065372"
+    },
+    {
+      "from": "gatheral",
+      "to": "gatheral2006",
+      "type": "Autoria",
+      "description": "Gatheral é o autor de The Volatility Surface.",
+      "institution": "Wiley — The Volatility Surface",
+      "source": "https://www.wiley.com/en-br/shop/general-finance-investments/the-volatility-surface-a-practitioner%27s-guide-p-9780471792512"
+    },
+    {
+      "from": "taleb",
+      "to": "gatheral2006",
+      "type": "Comentário",
+      "description": "Taleb escreveu o prefácio do livro de Gatheral.",
+      "institution": "Wiley — The Volatility Surface",
+      "source": "https://www.wiley.com/en-br/shop/general-finance-investments/the-volatility-surface-a-practitioner%27s-guide-p-9780471792512"
+    },
+    {
+      "from": "heston1993",
+      "to": "gatheral2006",
+      "type": "Desenvolvimento",
+      "description": "O livro aborda modelos de volatilidade estocástica na avaliação de superfícies e opções, incluindo Heston.",
+      "institution": "Wiley — The Volatility Surface",
+      "source": "https://www.wiley.com/en-br/shop/general-finance-investments/the-volatility-surface-a-practitioner%27s-guide-p-9780471792512"
+    },
+    {
+      "from": "dupire1994",
+      "to": "gatheral2006",
+      "type": "Desenvolvimento",
+      "description": "Gatheral inclui volatilidade local e a relação com o sorriso observado, campo inaugurado por Dupire.",
+      "institution": "Wiley — The Volatility Surface",
+      "source": "https://www.wiley.com/en-br/shop/general-finance-investments/the-volatility-surface-a-practitioner%27s-guide-p-9780471792512"
+    },
+    {
+      "from": "gatheral",
+      "to": "rough2018",
+      "type": "Autoria",
+      "description": "Gatheral, Jaisson e Rosenbaum publicaram Volatility is rough.",
+      "institution": "Quantitative Finance — Volatility is rough",
+      "source": "https://doi.org/10.1080/14697688.2017.1393551"
+    },
+    {
+      "from": "rosenbaum",
+      "to": "rough2018",
+      "type": "Autoria",
+      "description": "Rosenbaum é coautor do artigo que fundamenta a modelagem de rough volatility.",
+      "institution": "Quantitative Finance — Volatility is rough",
+      "source": "https://doi.org/10.1080/14697688.2017.1393551"
+    },
+    {
+      "from": "heston1993",
+      "to": "roughHeston2019",
+      "type": "Desenvolvimento",
+      "description": "El Euch e Rosenbaum adaptam o modelo de Heston, substituindo a equação de Riccati clássica pela fracionária.",
+      "institution": "El Euch e Rosenbaum, artigo original",
+      "source": "https://doi.org/10.1111/mafi.12173"
+    },
+    {
+      "from": "rough2018",
+      "to": "roughHeston2019",
+      "type": "Desenvolvimento",
+      "description": "A evidência de volatilidade rugosa motiva a sua incorporação a um modelo Heston de precificação.",
+      "institution": "El Euch e Rosenbaum, artigo original",
+      "source": "https://doi.org/10.1111/mafi.12173"
+    },
+    {
+      "from": "rosenbaum",
+      "to": "roughHeston2019",
+      "type": "Autoria",
+      "description": "Rosenbaum e El Euch publicaram a função característica de rough Heston.",
+      "institution": "El Euch e Rosenbaum, artigo original",
+      "source": "https://doi.org/10.1111/mafi.12173"
+    },
+    {
+      "from": "rosenbaum",
+      "to": "bachelierPrize2020",
+      "type": "Consequência",
+      "description": "Rosenbaum recebeu o prêmio Louis Bachelier de 2020 por sua pesquisa.",
+      "institution": "École Polytechnique — prêmio Louis Bachelier",
+      "source": "https://www.polytechnique.edu/en/news/mathieu-rosenbaum-winner-louis-bachelier-prize-2020"
+    },
+    {
+      "from": "haug",
+      "to": "haugTaleb2011",
+      "type": "Autoria",
+      "description": "Haug é coautor de Taleb no artigo que critica a atribuição e utilização do modelo clássico de opções.",
+      "institution": "Journal of Economic Behavior & Organization — Haug e Taleb",
+      "source": "https://doi.org/10.1016/j.jebo.2010.09.013"
+    },
+    {
+      "from": "scholes",
+      "to": "scholes2026",
+      "type": "Autoria",
+      "description": "Scholes discutiu construção de carteira e gestão dinâmica de risco com Phil e Allan Maymin em novembro de 2026.",
+      "institution": "Janus Henderson — entrevista de novembro de 2026",
+      "source": "https://www.janushenderson.com/en-dk/institutional/article/the-total-portfolio-approach-and-dynamic-risk-management/"
     }
   ]
 };
