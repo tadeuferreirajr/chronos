@@ -169,10 +169,7 @@ window.CHRONOS_NETWORK = {
       "area": "Economia",
       "kind": "Obra",
       "group": "evolucao",
-      "description": "Ensaio sobre população e limites de recursos.",
-      "alsoGroups": [
-        "smith"
-      ]
+      "description": "Ensaio sobre população e limites de recursos."
     },
     {
       "id": "notebooks",
@@ -472,10 +469,7 @@ window.CHRONOS_NETWORK = {
       "area": "Economia",
       "kind": "Obra",
       "group": "aristoteles",
-      "description": "Análise crítica da economia política, incluindo a investigação do valor e da troca.",
-      "alsoGroups": [
-        "smith"
-      ]
+      "description": "Análise crítica da economia política, incluindo a investigação do valor e da troca."
     },
     {
       "id": "aftervirtue",
@@ -2131,16 +2125,16 @@ window.CHRONOS_NETWORK = {
     {
       "from": "wealth1776",
       "to": "hayek1945",
-      "type": "Legado indireto",
-      "description": "A ideia de coordenação descentralizada de Smith integra a tradição intelectual da ordem espontânea; Hayek desenvolve um argumento complementar sobre conhecimento disperso.",
+      "type": "Influência",
+      "description": "Legado indireto: A ideia de coordenação descentralizada de Smith integra a tradição intelectual da ordem espontânea; Hayek desenvolve um argumento complementar sobre conhecimento disperso.",
       "source": "https://www.federalreserve.gov/newsevents/speech/quarles20191101a.htm",
       "institution": "Federal Reserve"
     },
     {
       "from": "wealth1776",
       "to": "friedman1962",
-      "type": "Legado indireto",
-      "description": "A defesa contemporânea dos mercados competitivos de Friedman integra uma linhagem que remonta a Smith, embora suas propostas e contextos sejam distintos.",
+      "type": "Influência",
+      "description": "Legado indireto: A defesa contemporânea dos mercados competitivos de Friedman integra uma linhagem que remonta a Smith, embora suas propostas e contextos sejam distintos.",
       "source": "https://plato.stanford.edu/Entries/capitalism/",
       "institution": "Stanford Encyclopedia of Philosophy"
     }
