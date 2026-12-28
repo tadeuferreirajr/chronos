@@ -8,25 +8,24 @@ const button=(txt,fn,cls='')=>{const b=el('button',cls,txt);b.type='button';b.ad
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const date=n=>n.year<0?Math.abs(n.year)+' a.C.':String(n.year||'');
 const types=[...new Set(edges.map(e=>e.type))];
-const light=['#9b5b27','#875795','#22775e','#b44f42','#778492','#9a6b25','#306b9e','#5c7f55','#8253a1','#5b77a3','#9b5f78','#66788d'];
-const dark=['#e6ad79','#d8a1e8','#81c9aa','#f6a094','#a5b7c9','#e1b876','#82b6f4','#a8ce99','#c5a5eb','#a5bce6','#e7acc6','#b1c2d4'];
+const light=['#9b5b27','#875795','#22775e','#b44f42','#778492','#9a6b25','#306b9e','#5c7f55','#8253a1','#5b77a3','#9b5f78'];
+const dark=['#e6ad79','#d8a1e8','#81c9aa','#f6a094','#a5b7c9','#e1b876','#82b6f4','#a8ce99','#c5a5eb','#a5bce6','#e7acc6'];
 const color=t=>(document.documentElement.dataset.theme==='dark'?dark:light)[Math.max(0,types.indexOf(t))];
 const nodeColor=n=>({Pessoa:'#3b8a78',Obra:'#5287ba',Evento:'#c18a49',Movimento:'#9678c3'}[n.kind]||'#8193a7');
 const params=new URLSearchParams(location.search);
-const inScope=(n,s)=>s==='all'||n.group===s||n.alsoGroups?.includes(s);
-const rootDefaults={faust:'faust',revolucao:'french',evolucao:'darwin',shakespeare:'shakespeare',aristoteles:'aristotle',bachelier:'bachelier1900',smith:'wealth1776'};
+const rootDefaults={faust:'faust',revolucao:'french',evolucao:'darwin',shakespeare:'shakespeare',aristoteles:'aristotle',bachelier:'bachelier1900'};
 let scope=groups.has(params.get('group'))?params.get('group'):params.get('group')==='all'?'all':'bachelier';
-let requested=byId.get(params.get('focus'));if(requested&&!inScope(requested,scope))scope=requested.group;
+let requested=byId.get(params.get('focus'));if(requested&&scope!=='all')scope=requested.group;
 let mode=({focus:'explore',graph:'overview',list:'catalog',living:'catalog'}[params.get('mode')]||params.get('mode')||'explore');
 if(!['explore','path','catalog','overview'].includes(mode))mode='explore';
 let living=params.get('view')==='living'||params.get('mode')==='living', type='all';
 let root=requested?.id||defaultRoot(), selected=root, selectedEdge=null, visible=new Set(), positions=new Map(), pathEdges=null, historyStack=[];
 let enlarged=false; let camera={x:0,y:0,z:1}, size={w:0,h:0}, mobile=window.innerWidth<=700, toastTimer;
-const allNodes=()=>nodes.filter(n=>inScope(n,scope));
+const allNodes=()=>nodes.filter(n=>scope==='all'||n.group===scope);
 function defaultRoot(){return byId.has(rootDefaults[scope])?rootDefaults[scope]:(allNodes()[0]||nodes[0]).id}
 const incident=id=>edges.filter(e=>(e.from===id||e.to===id)&&(type==='all'||e.type===type));
 const other=(e,id)=>e.from===id?e.to:e.from;
-const priority=['Influência','Desenvolvimento','Crítica','Autoria','Adaptação','Inspiração','Ensino','Comentário','Tradução','Consequência','Contexto histórico','Legado indireto'];
+const priority=['Influência','Desenvolvimento','Crítica','Autoria','Adaptação','Inspiração','Ensino','Comentário','Tradução','Consequência','Contexto histórico'];
 function neighbors(id,direction){return incident(id).filter(e=>direction===0|| (direction===1?e.from===id:e.to===id)).sort((a,b)=>priority.indexOf(a.type)-priority.indexOf(b.type)||byId.get(other(a,id)).year-byId.get(other(b,id)).year)}
 function hiddenCount(id){return new Set(incident(id).map(e=>other(e,id)).filter(n=>!visible.has(n))).size}
 function snapshot(){return {scope,mode,root,selected,selectedEdge,visible:new Set(visible),positions:new Map([...positions].map(([k,v])=>[k,{...v}])),pathEdges:pathEdges&&new Set(pathEdges),camera:{...camera},type,living}}
@@ -35,14 +34,14 @@ function restore(){const s=historyStack.pop();if(!s)return;({scope,mode,root,sel
 function place(id,parent,dir,slot=0,total=1){if(positions.has(id))return;const p=positions.get(parent)||{x:0,y:0};const lanes=[slot-(total-1)/2,0,1,-1,2,-2,3,-3,4,-4,5,-5,6,-6,7,-7];let candidate;
 for(let step=1;step<12;step++){for(const lane of lanes){candidate=mobile?{x:p.x+lane*240,y:p.y+dir*step*168}:{x:p.x+dir*step*320,y:p.y+lane*155};if([...positions.values()].every(q=>Math.abs(q.x-candidate.x)>(mobile?205:250)||Math.abs(q.y-candidate.y)>142)){positions.set(id,candidate);return}}}positions.set(id,candidate)}
 function addNeighbors(id,limit=2){for(const dir of [-1,1]){const unique=[...new Set(neighbors(id,dir).map(e=>other(e,id)))].filter(n=>!visible.has(n)).slice(0,limit);unique.forEach((n,i)=>{visible.add(n);place(n,id,dir,i,unique.length)})}}
-function resetGraph(id){root=id;selected=id;selectedEdge=null;pathEdges=null;visible=new Set([id]);positions=new Map([[id,{x:0,y:0}]]);addNeighbors(id,id==='wealth1776'?(mobile?2:6):(mobile?1:3))}
-function focus(id,push=true){if(!byId.has(id))return;if(push)remember();if(!inScope(byId.get(id),scope))scope=byId.get(id).group;mode='explore';living=false;resetGraph(id);syncControls();renderAll(true)}
+function resetGraph(id){root=id;selected=id;selectedEdge=null;pathEdges=null;visible=new Set([id]);positions=new Map([[id,{x:0,y:0}]]);addNeighbors(id,mobile?1:3)}
+function focus(id,push=true){if(!byId.has(id))return;if(push)remember();if(scope!=='all')scope=byId.get(id).group;mode='explore';living=false;resetGraph(id);syncControls();renderAll(true)}
 function expand(id,all=false){if(mode==='path'){focus(id);return}remember();addNeighbors(id,all?Infinity:2);selectedEdge=null;selected=id;renderAll(false);fitGraph(true)}
 function revealEdge(e,id){if(!visible.has(other(e,id))){remember();let n=other(e,id);visible.add(n);place(n,id,e.from===id?1:-1)}selectEdge(e.i,true)}
 function selectNode(id){selected=id;selectedEdge=null;renderGraph();renderDetail();updateHeader()}
 function selectEdge(i,open=false){selectedEdge=i;renderGraph();renderDetail();if(open||mobile)setInspector(true);updateHeader()}
 function setInspector(open){$('inspector').classList.toggle('expanded',open);$('detail-toggle').setAttribute('aria-expanded',String(open));$('detail-toggle').textContent=open?'⌄':'⌃'}
-const short={wealth1776:'A Riqueza das Nações',hume1752:'Hume · Political Discourses',quesnay1758:'Quesnay · Tableau',ricardo1817:'Ricardo · Princípios',mill1848:'J. S. Mill · Princípios',hayek1945:'Hayek · Conhecimento',friedman1962:'Friedman · Capitalism',bachelier1900:'Théorie de la spéculation',samuelson1965:'Samuelson · warrants',merton1973:'Merton · opções racionais',merton1974:'Merton · risco de crédito',mandelbrot1963:'Mandelbrot · preços',hp1981:'Precificação por martingais',bachelier2022:'Guia de Bachelier (2022)',haugTaleb2011:'Haug & Taleb · heurísticas',roughHeston2019:'Rough Heston',bsde1997:'BSDE em finanças',duffie1999:'Duffie · títulos com risco',hestonNandi2000:'Heston–Nandi GARCH',scholes2026:'Scholes · gestão de risco',wilmott2007:'Wilmott · Quant Finance',dermankani1994:'Derman–Kani Smile',hullwhite1987:'Hull–White · volatilidade'};
+const short={bachelier1900:'Théorie de la spéculation',samuelson1965:'Samuelson · warrants',merton1973:'Merton · opções racionais',merton1974:'Merton · risco de crédito',mandelbrot1963:'Mandelbrot · preços',hp1981:'Precificação por martingais',bachelier2022:'Guia de Bachelier (2022)',haugTaleb2011:'Haug & Taleb · heurísticas',roughHeston2019:'Rough Heston',bsde1997:'BSDE em finanças',duffie1999:'Duffie · títulos com risco',hestonNandi2000:'Heston–Nandi GARCH',scholes2026:'Scholes · gestão de risco',wilmott2007:'Wilmott · Quant Finance',dermankani1994:'Derman–Kani Smile',hullwhite1987:'Hull–White · volatilidade'};
 function lines(n){const s=short[n.id]||n.title,words=s.split(/\s+/),result=[];let line='';for(const word of words){if(line&&line.length+word.length>(enlarged?16:19)){result.push(line);line=word}else line+=(line?' ':'')+word}if(line)result.push(line);if(result.length>2){result.length=2;result[1]=result[1].slice(0,enlarged?16:19)+'…'}return result}
 function shownEdges(){return edges.filter(e=>visible.has(e.from)&&visible.has(e.to)&&(type==='all'||e.type===type)&&(!pathEdges||pathEdges.has(e.i)))}
 function markers(){const d=$('defs');d.replaceChildren();types.forEach((t,i)=>{let m=svg('marker',{id:'arrow'+i,markerWidth:9,markerHeight:9,refX:8,refY:4.5,orient:'auto',markerUnits:'userSpaceOnUse',viewBox:'0 0 9 9'});m.append(svg('path',{d:'M 0 0 L 9 4.5 L 0 9 z',fill:color(t)}));d.append(m)})}
@@ -53,7 +52,7 @@ function renderGraph(){
  const x1=a.x+ux*(r(e.from)+2),y1=a.y+uy*(r(e.from)+2),x2=b.x-ux*(r(e.to)+6),y2=b.y-uy*(r(e.to)+6);
  const curve=mobile?'M'+x1+','+y1+' C'+x1+','+((y1+y2)/2)+' '+x2+','+((y1+y2)/2)+' '+x2+','+y2:'M'+x1+','+y1+' C'+((x1+x2)/2)+','+y1+' '+((x1+x2)/2)+','+y2+' '+x2+','+y2;
  let g=svg('g',{'class':'edge'+(selectedEdge===e.i?' selected':'')+(active&&selectedEdge!==e.i?' dim':''),'data-edge':e.i,tabindex:0,role:'button','aria-label':byId.get(e.from).title+' — '+e.type+' — '+byId.get(e.to).title});
- g.append(svg('title',{},e.type+' · '+e.description),svg('path',{class:'edge-hit',d:curve}),svg('path',{class:'edge-line',d:curve,stroke:color(e.type),...(e.type==='Legado indireto'?{'stroke-dasharray':'7 5'}:{}),'marker-end':'url(#arrow'+types.indexOf(e.type)+')'}));
+ g.append(svg('title',{},e.type+' · '+e.description),svg('path',{class:'edge-hit',d:curve}),svg('path',{class:'edge-line',d:curve,stroke:color(e.type),'marker-end':'url(#arrow'+types.indexOf(e.type)+')'}));
  g.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();selectEdge(e.i,true)}});ee.append(g);
  if(mode==='path')ee.append(svg('text',{x:(x1+x2)/2+(mobile?40:0),y:(y1+y2)/2-8,'text-anchor':'middle',class:'edge-path-label'},e.type));
  });
@@ -100,7 +99,7 @@ function fillPaths(){const from=$('path-from'),to=$('path-to'),oldF=from.value,o
 function syncControls(){ $('scope').value=scope;$('relation-type').value=type;$('living').setAttribute('aria-pressed',String(living));document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));$('workspace').hidden=mode==='catalog';$('catalog').hidden=mode!=='catalog';$('path-tools').hidden=mode!=='path';$('map-message').hidden=true;if(mode==='path')fillPaths()}
 function setMode(m){if(mode===m)return;remember();mode=m;living=false;selectedEdge=null;if(m==='explore')resetGraph(selected||root);else if(m==='overview')overview();else if(m==='path'){resetGraph(root);$('path-status').textContent='Escolha origem e destino.'}syncControls();renderAll(true)}
 function changeType(t){remember();type=t;$('relation-type').value=t;if(mode==='explore')resetGraph(root);if(mode==='path')runPath(false);else renderAll(true)}
-function findPath(from,to,directed){let queue=[from],prev=new Map([[from,null]]);while(queue.length){let id=queue.shift();if(id===to)break;for(const e of incident(id)){if(directed&&e.from!==id)continue;let n=other(e,id);if(!inScope(byId.get(n),scope))continue;if(!prev.has(n)){prev.set(n,{id,e});queue.push(n)}}}if(!prev.has(to))return null;let ids=[to],es=[];while(ids[0]!==from){let p=prev.get(ids[0]);es.unshift(p.e);ids.unshift(p.id)}return {ids,es}}
+function findPath(from,to,directed){let queue=[from],prev=new Map([[from,null]]);while(queue.length){let id=queue.shift();if(id===to)break;for(const e of incident(id)){if(directed&&e.from!==id)continue;let n=other(e,id);if(scope!=='all'&&byId.get(n).group!==scope)continue;if(!prev.has(n)){prev.set(n,{id,e});queue.push(n)}}}if(!prev.has(to))return null;let ids=[to],es=[];while(ids[0]!==from){let p=prev.get(ids[0]);es.unshift(p.e);ids.unshift(p.id)}return {ids,es}}
 function runPath(push=true){const from=$('path-from').value,to=$('path-to').value;if(!from||!to||from===to){$('path-status').textContent='Escolha dois registros distintos.';return}if(push)remember();let p=findPath(from,to,true),directed=!!p;if(!p)p=findPath(from,to,false);if(!p){$('path-status').textContent='Não há caminho documentado com esses filtros.';$('map-message').textContent='Sem caminho documentado entre os registros.';$('map-message').hidden=false;return}root=from;selected=to;selectedEdge=null;visible=new Set(p.ids);positions=new Map(p.ids.map((id,i)=>[id,mobile?{x:0,y:i*172}:{x:i*275,y:0}]));pathEdges=new Set(p.es.map(e=>e.i));$('map-message').hidden=true;$('path-status').textContent=p.es.length+' conexões'+(directed?' · direção documentada':' · inclui setas percorridas ao contrário');renderAll(true)}
 function renderCatalog(){const q=norm($('catalog-query').value),sort=$('catalog-sort').value,items=allNodes().filter(n=>(!living||n.living)&&(!q||norm(n.title+' '+n.author+' '+n.area).includes(q)));items.sort((a,b)=>sort==='year'?a.year-b.year:sort==='name'?a.title.localeCompare(b.title):incident(b.id).length-incident(a.id).length||a.title.localeCompare(b.title));$('catalog-count').textContent=items.length+' registros'+(living?' contemporâneos':'');const d=$('catalog-items');d.replaceChildren();items.forEach(n=>{let b=button('',()=>focus(n.id),'catalog-item');b.style.setProperty('--node-color',nodeColor(n));b.append(el('strong','',n.title),el('small','',date(n)+' · '+n.kind+(n.living?' · vivo/a':'')),el('span','catalog-degree',incident(n.id).length+' conexões →'));d.append(b)});if(!items.length)d.append(el('p','','Nenhum registro encontrado.'))}
 function toast(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,2400)}
