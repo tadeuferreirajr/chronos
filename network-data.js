@@ -24,6 +24,10 @@ window.CHRONOS_NETWORK = {
     [
       "bachelier",
       "Bachelier e a matemática financeira"
+    ],
+    [
+      "smith",
+      "Adam Smith · A Riqueza das Nações"
     ]
   ],
   "nodes": [
@@ -165,7 +169,10 @@ window.CHRONOS_NETWORK = {
       "area": "Economia",
       "kind": "Obra",
       "group": "evolucao",
-      "description": "Ensaio sobre população e limites de recursos."
+      "description": "Ensaio sobre população e limites de recursos.",
+      "alsoGroups": [
+        "smith"
+      ]
     },
     {
       "id": "notebooks",
@@ -465,7 +472,10 @@ window.CHRONOS_NETWORK = {
       "area": "Economia",
       "kind": "Obra",
       "group": "aristoteles",
-      "description": "Análise crítica da economia política, incluindo a investigação do valor e da troca."
+      "description": "Análise crítica da economia política, incluindo a investigação do valor e da troca.",
+      "alsoGroups": [
+        "smith"
+      ]
     },
     {
       "id": "aftervirtue",
@@ -1030,6 +1040,83 @@ window.CHRONOS_NETWORK = {
       "area": "Economia",
       "kind": "Obra",
       "group": "bachelier"
+    },
+    {
+      "id": "wealth1776",
+      "title": "A Riqueza das Nações",
+      "author": "Adam Smith",
+      "year": 1776,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "smith",
+      "description": "An Inquiry into the Nature and Causes of the Wealth of Nations. Marco da economia política: divisão do trabalho, produtividade, comércio, preços e finanças públicas. Smith reconhece também funções do Estado e os riscos de privilégios e monopólios.",
+      "profile": "https://www.gla.ac.uk/explore/adamsmith300/lifeworkandlegacy/keyworks/wealthofnations/"
+    },
+    {
+      "id": "hume1752",
+      "title": "Political Discourses",
+      "author": "David Hume",
+      "year": 1752,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "smith",
+      "description": "Ensaios sobre comércio, moeda e juros. Hume foi amigo e interlocutor intelectual de Smith.",
+      "profile": "https://plato.stanford.edu/archives/fall2024/entries/economics-early-modern/"
+    },
+    {
+      "id": "quesnay1758",
+      "title": "Tableau économique",
+      "author": "François Quesnay",
+      "year": 1758,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "smith",
+      "description": "Obra central da fisiocracia: circulação da renda e reprodução econômica. A tradição fisiocrática ajudou a formar o ambiente intelectual de Smith.",
+      "profile": "https://plato.stanford.edu/archives/fall2024/entries/economics-early-modern/"
+    },
+    {
+      "id": "ricardo1817",
+      "title": "Princípios de Economia Política e Tributação",
+      "author": "David Ricardo",
+      "year": 1817,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "smith",
+      "description": "On the Principles of Political Economy and Taxation. Reformula questões clássicas de valor, renda da terra e distribuição; formula o princípio da vantagem comparativa.",
+      "profile": "https://www.cambridge.org/core/books/on-the-principles-of-political-economy-and-taxation/5C17BF2152379956950601EFE05AE14F"
+    },
+    {
+      "id": "mill1848",
+      "title": "Princípios de Economia Política",
+      "author": "John Stuart Mill",
+      "year": 1848,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "smith",
+      "description": "Principles of Political Economy. Sistematiza e revisa a economia clássica, distinguindo produção e distribuição e discutindo instituições sociais.",
+      "profile": "https://eppi.ioe.ac.uk/cms/Portals/0/PDF%20reviews%20and%20summaries/Political%20Economy%20Education%202014%20Novelli%20report.pdf"
+    },
+    {
+      "id": "hayek1945",
+      "title": "The Use of Knowledge in Society",
+      "author": "Friedrich Hayek",
+      "year": 1945,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "smith",
+      "description": "Artigo sobre como preços coordenam conhecimento disperso na sociedade. Insere-se na tradição de ordem espontânea, mas desenvolve um argumento distinto do de Smith.",
+      "profile": "https://www.federalreserve.gov/newsevents/speech/quarles20191101a.htm"
+    },
+    {
+      "id": "friedman1962",
+      "title": "Capitalism and Freedom",
+      "author": "Milton Friedman",
+      "year": 1962,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "smith",
+      "description": "Defende a relação entre liberdade econômica e política mediante mercados competitivos. É uma interpretação moderna da tradição liberal, não uma reprodução das teses de Smith.",
+      "profile": "https://plato.stanford.edu/Entries/capitalism/"
     }
   ],
   "edges": [
@@ -1976,6 +2063,86 @@ window.CHRONOS_NETWORK = {
       "description": "Scholes discutiu construção de carteira e gestão dinâmica de risco com Phil e Allan Maymin em novembro de 2026.",
       "institution": "Janus Henderson — entrevista de novembro de 2026",
       "source": "https://www.janushenderson.com/en-dk/institutional/article/the-total-portfolio-approach-and-dynamic-risk-management/"
+    },
+    {
+      "from": "hume1752",
+      "to": "wealth1776",
+      "type": "Influência",
+      "description": "O diálogo duradouro de Smith com Hume sobre comércio, moeda e sociedade contribuiu para sua formação econômica; a seta representa a influência intelectual, não dependência exclusiva.",
+      "source": "https://plato.stanford.edu/archives/fall2024/entries/economics-early-modern/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "quesnay1758",
+      "to": "wealth1776",
+      "type": "Influência",
+      "description": "Smith conheceu os fisiocratas e dialogou com sua análise da produção e da ordem econômica, sem aceitar que somente a agricultura gerasse riqueza.",
+      "source": "https://plato.stanford.edu/archives/fall2024/entries/economics-early-modern/",
+      "institution": "Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "from": "wealth1776",
+      "to": "malthus",
+      "type": "Crítica",
+      "description": "No capítulo XVI da primeira edição, Malthus questiona explicitamente Smith: o aumento da riqueza agregada não implica necessariamente melhora das condições dos trabalhadores.",
+      "source": "https://www.openstax.marxists.info/reference/subject/economics/malthus/ch16.htm",
+      "institution": "Texto original de Malthus"
+    },
+    {
+      "from": "wealth1776",
+      "to": "ricardo1817",
+      "type": "Desenvolvimento",
+      "description": "Ricardo retoma a economia política de Smith, revê sua explicação da renda da terra e amplia a análise do comércio internacional.",
+      "source": "https://www.cambridge.org/core/books/on-the-principles-of-political-economy-and-taxation/5C17BF2152379956950601EFE05AE14F",
+      "institution": "Cambridge University Press"
+    },
+    {
+      "from": "wealth1776",
+      "to": "capital",
+      "type": "Crítica",
+      "description": "Marx investiga criticamente a tradição clássica de Smith e Ricardo, reformulando a análise do valor, trabalho e exploração.",
+      "source": "https://academic.oup.com/book/431/chapter/135224096",
+      "institution": "Oxford University Press"
+    },
+    {
+      "from": "ricardo1817",
+      "to": "capital",
+      "type": "Crítica",
+      "description": "Marx retoma e critica categorias da economia clássica ricardiana, especialmente o valor e a distribuição.",
+      "source": "https://academic.oup.com/book/431/chapter/135224096",
+      "institution": "Oxford University Press"
+    },
+    {
+      "from": "ricardo1817",
+      "to": "mill1848",
+      "type": "Desenvolvimento",
+      "description": "Mill sistematiza a tradição clássica e considera Ricardo uma referência fundamental, desenvolvendo questões de produção e distribuição.",
+      "source": "https://www.cambridge.org/core/books/on-the-principles-of-political-economy-and-taxation/5C17BF2152379956950601EFE05AE14F",
+      "institution": "Cambridge University Press"
+    },
+    {
+      "from": "wealth1776",
+      "to": "mill1848",
+      "type": "Desenvolvimento",
+      "description": "Mill sucede Smith e Ricardo na tradição de economia política clássica, com revisões e uma atenção maior às instituições sociais.",
+      "source": "https://www.encyclopedia.com/finance/encyclopedias-almanacs-transcripts-and-maps/classical-economics",
+      "institution": "Encyclopedia.com"
+    },
+    {
+      "from": "wealth1776",
+      "to": "hayek1945",
+      "type": "Legado indireto",
+      "description": "A ideia de coordenação descentralizada de Smith integra a tradição intelectual da ordem espontânea; Hayek desenvolve um argumento complementar sobre conhecimento disperso.",
+      "source": "https://www.federalreserve.gov/newsevents/speech/quarles20191101a.htm",
+      "institution": "Federal Reserve"
+    },
+    {
+      "from": "wealth1776",
+      "to": "friedman1962",
+      "type": "Legado indireto",
+      "description": "A defesa contemporânea dos mercados competitivos de Friedman integra uma linhagem que remonta a Smith, embora suas propostas e contextos sejam distintos.",
+      "source": "https://plato.stanford.edu/Entries/capitalism/",
+      "institution": "Stanford Encyclopedia of Philosophy"
     }
   ]
 };
