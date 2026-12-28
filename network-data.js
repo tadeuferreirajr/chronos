@@ -626,6 +626,76 @@ window.CHRONOS_NETWORK = {
       "kind": "Obra",
       "group": "bachelier",
       "description": "Estudo moderno sobre o modelo normal de Bachelier, motivado pela transição de modelos em mercados de energia em 2020."
+    },
+    {
+      "id": "taleb",
+      "title": "Nassim Nicholas Taleb",
+      "author": "Nassim Nicholas Taleb (1960–)",
+      "year": 1960,
+      "area": "Economia",
+      "kind": "Pessoa",
+      "group": "bachelier",
+      "description": "Ex-operador de opções, pesquisador de incerteza, risco e eventos extremos. Critica o uso acrítico de modelos financeiros, especialmente sob caudas pesadas."
+    },
+    {
+      "id": "mandelbrot1963",
+      "title": "The Variation of Certain Speculative Prices",
+      "author": "Benoît Mandelbrot",
+      "year": 1963,
+      "area": "Ciência",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Propõe generalizar o movimento aleatório de Bachelier substituindo a distribuição normal das variações logarítmicas por leis estáveis de Pareto, capazes de representar caudas pesadas."
+    },
+    {
+      "id": "thorp1967",
+      "title": "Beat the Market",
+      "author": "Edward O. Thorp e Sheen T. Kassouf",
+      "year": 1967,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Abordagem empírica de precificação e proteção de warrants. Black e Scholes reconhecem a contribuição da construção de posições protegidas; Haug e Taleb destacam essa tradição prática."
+    },
+    {
+      "id": "taleb1997",
+      "title": "Dynamic Hedging",
+      "author": "Nassim Nicholas Taleb",
+      "year": 1997,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Manual de gestão e negociação de opções simples e exóticas. Discute adaptações de Black–Scholes–Merton, sensibilidades, superfícies de volatilidade e riscos fora do modelo."
+    },
+    {
+      "id": "wild2006",
+      "title": "Wild Randomness",
+      "author": "Benoît Mandelbrot e Nassim Nicholas Taleb",
+      "year": 2006,
+      "area": "Ciência",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Artigo conjunto que contrasta aleatoriedade moderada e selvagem, enfatizando o impacto desproporcional de observações extremas em distribuições de caudas pesadas."
+    },
+    {
+      "id": "taleb2007",
+      "title": "The Black Swan (O Cisne Negro)",
+      "author": "Nassim Nicholas Taleb",
+      "year": 2007,
+      "area": "Filosofia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Publicado em português como A Lógica do Cisne Negro. Discute eventos raros altamente consequentes, limites da previsão e fragilidade do conhecimento sobre probabilidades."
+    },
+    {
+      "id": "haugTaleb2011",
+      "title": "Option traders use sophisticated heuristics",
+      "author": "Espen Gaarder Haug e Nassim Nicholas Taleb",
+      "year": 2011,
+      "area": "Economia",
+      "kind": "Obra",
+      "group": "bachelier",
+      "description": "Artigo que questiona a atribuição histórica e a aplicação prática da fórmula de Black–Scholes–Merton. Os autores argumentam que operadores seguem práticas de mercado anteriores e ajustam modelos às caudas e à assimetria; trata-se da tese dos autores, não de consenso."
     }
   ],
   "edges": [
@@ -1164,6 +1234,110 @@ window.CHRONOS_NETWORK = {
       "description": "Black e Scholes citam Samuelson explicitamente e criticam a dependência de parâmetros desconhecidos de retorno e desconto. Sua solução usa um portfólio protegido e a condição de ausência de arbitragem.",
       "institution": "Black e Scholes — artigo original, Princeton",
       "source": "https://www.cs.princeton.edu/courses/archive/fall08/cos323/papers/black_scholes73.pdf"
+    },
+    {
+      "from": "bachelier1900",
+      "to": "mandelbrot1963",
+      "type": "Crítica",
+      "description": "Mandelbrot parte explicitamente do processo de Bachelier e rejeita a distribuição gaussiana como descrição geral das variações empíricas de preços. Propõe leis estáveis de caudas pesadas.",
+      "institution": "The Journal of Business — Mandelbrot (1963)",
+      "source": "https://doi.org/10.1086/294632"
+    },
+    {
+      "from": "mandelbrot1963",
+      "to": "wild2006",
+      "type": "Desenvolvimento",
+      "description": "Mandelbrot e Taleb desenvolvem juntos a distinção entre aleatoriedade moderada e selvagem, consequência da importância das caudas nas distribuições.",
+      "institution": "Mandelbrot e Taleb — Wild randomness (2006)",
+      "source": "https://steveambler.uqam.ca/6080/articles/mandelbrot.taleb.2006.pdf"
+    },
+    {
+      "from": "mandelbrot1963",
+      "to": "taleb2007",
+      "type": "Influência",
+      "description": "Taleb reconhece Mandelbrot como mentor; a pesquisa de caudas pesadas de Mandelbrot fornece contexto matemático para a discussão de eventos extremos no livro de 2007.",
+      "institution": "Entrevista de Paul Solman (PBS) — transcrição",
+      "source": "https://ritholtz.com/2008/10/pbs-video-taleb-mandelbrot/"
+    },
+    {
+      "from": "taleb",
+      "to": "taleb1997",
+      "type": "Autoria",
+      "description": "Taleb escreve o manual de precificação, negociação e gestão de riscos de opções.",
+      "institution": "Wiley — Dynamic Hedging, sumário",
+      "source": "https://www.wiley.com/en-ca/shop/general-finance-investments/dynamic-hedging-managing-vanilla-and-exotic-options-p-9780471152804"
+    },
+    {
+      "from": "taleb",
+      "to": "wild2006",
+      "type": "Autoria",
+      "description": "Taleb é coautor de Mandelbrot no texto sobre aleatoriedade selvagem.",
+      "institution": "Mandelbrot e Taleb — Wild randomness (2006)",
+      "source": "https://steveambler.uqam.ca/6080/articles/mandelbrot.taleb.2006.pdf"
+    },
+    {
+      "from": "taleb",
+      "to": "taleb2007",
+      "type": "Autoria",
+      "description": "Taleb publica The Black Swan em 2007.",
+      "institution": "Random House — The Black Swan (2007)",
+      "source": "https://books.google.com/books/about/The_Black_Swan.html?id=mcgtAAAAYAAJ"
+    },
+    {
+      "from": "taleb",
+      "to": "haugTaleb2011",
+      "type": "Autoria",
+      "description": "Taleb e Haug publicam uma crítica histórica e prática à teoria clássica de precificação de opções.",
+      "institution": "Journal of Economic Behavior & Organization — Haug e Taleb (2011)",
+      "source": "https://doi.org/10.1016/j.jebo.2010.09.013"
+    },
+    {
+      "from": "bs1973",
+      "to": "taleb1997",
+      "type": "Desenvolvimento",
+      "description": "O livro inclui adaptação do delta de Black–Scholes–Merton, gamma e superfícies de volatilidade, com foco nos riscos encontrados na prática.",
+      "institution": "Wiley — Dynamic Hedging, sumário",
+      "source": "https://www.wiley.com/en-ca/shop/general-finance-investments/dynamic-hedging-managing-vanilla-and-exotic-options-p-9780471152804"
+    },
+    {
+      "from": "thorp1967",
+      "to": "bs1973",
+      "type": "Influência",
+      "description": "Black e Scholes creditam Thorp e Kassouf pela ideia de formar posições protegidas com ações e warrants; desenvolvem o argumento de equilíbrio para precificá-las.",
+      "institution": "Black e Scholes — artigo original (1973)",
+      "source": "https://www.cs.princeton.edu/courses/archive/fall08/cos323/papers/black_scholes73.pdf"
+    },
+    {
+      "from": "bachelier1900",
+      "to": "haugTaleb2011",
+      "type": "Contexto histórico",
+      "description": "Haug e Taleb remontam explicitamente à tese de 1900 ao reconstruir a história das fórmulas de opções e das práticas anteriores a 1973.",
+      "institution": "Journal of Economic Behavior & Organization — Haug e Taleb (2011)",
+      "source": "https://doi.org/10.1016/j.jebo.2010.09.013"
+    },
+    {
+      "from": "thorp1967",
+      "to": "haugTaleb2011",
+      "type": "Influência",
+      "description": "Os autores destacam a tradição prática de Thorp e Kassouf como precursora de métodos de precificação e hedge robustos.",
+      "institution": "Journal of Economic Behavior & Organization — Haug e Taleb (2011)",
+      "source": "https://doi.org/10.1016/j.jebo.2010.09.013"
+    },
+    {
+      "from": "bs1973",
+      "to": "haugTaleb2011",
+      "type": "Crítica",
+      "description": "Haug e Taleb argumentam que o modelo clássico, em suas hipóteses originais, não descreve integralmente as práticas de operadores nem os riscos de saltos e caudas pesadas.",
+      "institution": "Journal of Economic Behavior & Organization — Haug e Taleb (2011)",
+      "source": "https://doi.org/10.1016/j.jebo.2010.09.013"
+    },
+    {
+      "from": "merton1973",
+      "to": "haugTaleb2011",
+      "type": "Crítica",
+      "description": "O artigo critica o argumento de proteção dinâmica em tempo contínuo e discute a fragilidade das hipóteses de replicação quando existem saltos ou caudas pesadas.",
+      "institution": "Journal of Economic Behavior & Organization — Haug e Taleb (2011)",
+      "source": "https://doi.org/10.1016/j.jebo.2010.09.013"
     }
   ]
 };
